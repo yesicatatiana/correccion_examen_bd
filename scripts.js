@@ -200,3 +200,5 @@ db.productos.deleteOne({ sku: "A043" });
 //Eliminar todos los productos con stock igual a 0.
 
 db.productos.deleteMany({ stock: { $eq: 0 } });
+
+
